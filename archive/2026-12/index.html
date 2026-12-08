@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>What Dispatch Heard in December — Alexandria, Virginia</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Pedestrian, cyclist, and scooter strikes on Alexandria&#x27;s public dispatch audio in December 2026, plus crashes on corridors of interest. Updated as new incidents are confirmed.">
+  <link rel="canonical" href="https://alxdispatch.org/archive/2026-12/">
+  <meta property="og:title" content="What Dispatch Heard in December">
+  <meta property="og:description" content="Pedestrian, cyclist, and scooter strikes on Alexandria&#x27;s public dispatch audio in December 2026, plus crashes on corridors of interest. Updated as new incidents are confirmed.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://alxdispatch.org/archive/2026-12/">
+  <meta property="og:site_name" content="What Dispatch Heard in December">
+  <meta property="og:image" content="https://alxdispatch.org/archive/2026-12/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What Dispatch Heard in December">
+  <meta name="twitter:description" content="Pedestrian, cyclist, and scooter strikes on Alexandria&#x27;s public dispatch audio in December 2026, plus crashes on corridors of interest. Updated as new incidents are confirmed.">
+  <meta name="twitter:image" content="https://alxdispatch.org/archive/2026-12/og.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+:root {
+  --bg: #FAF7F2;
+  --fg: #1A1A1A;
+  --muted: #5A5A5A;
+  --hairline: #CFC8BE;
+  --accent-navy: #2A4F7C;
+  --accent-terracotta: #A84A35;
+  --card-bg: #FFFDF8;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: "Source Sans 3", "Source Sans Pro", -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+  font-size: 17px;
+  line-height: 1.65;
+}
+h1, h2, h3, .location {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+a { color: var(--accent-navy); text-decoration: none; border-bottom: 1px solid currentColor; }
+a:hover { opacity: 0.75; }
+main { max-width: 680px; margin: 0 auto; padding: 32px 24px 80px; }
+
+/* Masthead */
+.masthead {
+  padding: 56px 24px 28px;
+  border-bottom: 0.5px solid var(--hairline);
+  text-align: left;
+  max-width: 760px;
+  margin: 0 auto;
+}
+.eyebrow-top {
+  font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--muted); margin-bottom: 18px;
+}
+.masthead h1 {
+  font-size: 40px; line-height: 1.12; margin: 0 0 14px; max-width: 640px;
+}
+.masthead .subhead {
+  font-size: 17px; color: var(--muted); line-height: 1.55; max-width: 600px;
+  margin: 0;
+}
+.masthead .subhead a { color: var(--accent-navy); }
+
+/* Cards */
+article.incident {
+  background: var(--card-bg);
+  border: 0.5px solid var(--hairline);
+  border-radius: 2px;
+  padding: 22px 24px;
+  margin: 24px 0;
+  opacity: 0; transform: translateY(6px);
+  transition: opacity 500ms ease, transform 500ms ease;
+}
+article.incident.visible { opacity: 1; transform: none; }
+article.incident.heavier {
+  border-width: 0.5px; border-color: #9a5849; box-shadow: 0 0 0 1px #9a5849 inset;
+}
+article.incident .eyebrow {
+  font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--muted); margin-bottom: 8px;
+}
+article.incident h3.location {
+  font-size: 22px; margin: 0 0 12px; line-height: 1.2; color: var(--fg);
+}
+article.incident .pills { margin-bottom: 14px; display: flex; gap: 6px; flex-wrap: wrap; }
+.pill {
+  display: inline-block; padding: 2px 10px; border-radius: 2px;
+  font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase;
+  font-weight: 600;
+  border: 0.5px solid var(--hairline);
+  color: var(--muted); background: transparent;
+}
+.pill.type { color: var(--fg); }
+.pill.hit-and-run { background: var(--accent-terracotta); color: white; border-color: var(--accent-terracotta); }
+.pill.fatality { background: #6b1a1a; color: white; border-color: #6b1a1a; }
+.pill.reported { background: var(--accent-navy); color: white; border-color: var(--accent-navy); }
+.pill.school-zone { background: #c08540; color: white; border-color: #c08540; }
+.pill.crosswalk { background: #4a6a2e; color: white; border-color: #4a6a2e; }
+.pill.of-interest { background: transparent; color: var(--muted); border: 0.5px dashed var(--muted); }
+.pill.police { background: #3a4a66; color: white; border-color: #3a4a66; }
+.pill.transit { background: #8b6914; color: white; border-color: #8b6914; }
+.pill.vehicle-crash { background: #6c6c70; color: white; border-color: #6c6c70; }
+
+/* Corridor section divider */
+.section-divider { margin: 64px 0 8px; padding-top: 32px; border-top: 0.5px solid var(--hairline); }
+.section-divider h2 { font-family: "Playfair Display", Georgia, serif;
+                      font-size: 26px; margin: 0 0 6px; color: var(--fg); }
+.section-divider .intro { font-size: 14px; color: var(--muted); margin: 0 0 12px;
+                          line-height: 1.55; max-width: 600px; }
+.section-divider .intro b { color: var(--fg); }
+article.incident .excerpt {
+  font-family: "Playfair Display", Georgia, serif;
+  font-style: italic; font-size: 16px; line-height: 1.55;
+  border-left: 2px solid var(--hairline);
+  margin: 14px 0; padding: 2px 0 2px 18px;
+  color: #333;
+}
+article.incident .clips { margin: 14px 0 8px; }
+.clip {
+  padding: 8px 0; border-bottom: 0.5px dotted var(--hairline);
+}
+.clip:last-child { border-bottom: none; }
+.clip-meta { font-size: 12px; color: var(--muted); margin-bottom: 6px; font-family: ui-monospace, monospace; letter-spacing: 0.02em; }
+button.play-all {
+  font: inherit; font-size: 13px;
+  background: transparent; border: 0.5px solid var(--accent-navy);
+  color: var(--accent-navy); padding: 6px 12px; border-radius: 2px;
+  cursor: pointer; letter-spacing: 0.04em;
+  margin: 14px 0 4px;
+}
+button.play-all:hover { background: var(--accent-navy); color: white; }
+.tg.APD { color: #1b4f8a; font-weight: 700; }
+.tg.AFD { color: var(--accent-terracotta); font-weight: 700; }
+.clip audio { height: 34px; width: 100%; max-width: 480px; }
+.links { margin-top: 12px; display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
+a.coverage {
+  font-size: 13px; color: var(--accent-navy); border-bottom: 0;
+  letter-spacing: 0.02em;
+}
+a.coverage:hover { text-decoration: underline; }
+
+button.share-card {
+  font: inherit; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase;
+  background: transparent; border: 0.5px solid var(--hairline);
+  color: var(--muted); padding: 5px 12px; border-radius: 2px;
+  cursor: pointer; font-weight: 600; margin-left: auto;
+}
+button.share-card:hover { border-color: var(--accent-navy); color: var(--accent-navy); }
+button.share-card.copied { background: var(--accent-navy); color: white; border-color: var(--accent-navy); }
+
+footer {
+  margin-top: 64px; padding: 32px 0 0;
+  border-top: 0.5px solid var(--hairline);
+  font-size: 13px; color: var(--muted);
+}
+footer .byline { font-family: "Playfair Display", Georgia, serif; font-size: 16px; color: var(--fg); margin-bottom: 12px; }
+footer .last-updated { margin-top: 18px; font-size: 12px; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; }
+footer a { color: var(--muted); }
+
+@media (max-width: 640px) {
+  .masthead { padding: 36px 20px 24px; }
+  .masthead h1 { font-size: 30px; }
+  .masthead .subhead { font-size: 16px; }
+  main { padding: 20px 20px 60px; }
+  article.incident { padding: 18px 18px; }
+  article.incident h3.location { font-size: 19px; }
+}
+</style>
+</head>
+<body>
+<!--alx-navbar-->
+<div style="background:#234969;color:#fff;font-family:'Work Sans',-apple-system,Segoe UI,Roboto,sans-serif;display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;padding:11px 18px;font-size:13.5px;">
+  <a href="/" style="color:#fff;text-decoration:none;font-weight:600;margin-right:auto;">ALX Dispatch<span style="color:#F2CC44;">.</span></a>
+  <span style="display:flex;flex-wrap:wrap;gap:4px 14px;">
+    <a href="/" style="color:#fff;text-decoration:none;">Map</a>
+    <a href="/about/" style="color:#fff;text-decoration:none;">About</a>
+    <a href="/recommendations/" style="color:#fff;text-decoration:none;">Recommendations</a>
+    <a href="/methodology/" style="color:#fff;text-decoration:none;">Methodology</a>
+    <a href="/archive/" style="color:#fff;text-decoration:none;">Archive</a>
+  </span>
+</div>
+<h1>What Dispatch Heard in December</h1>
+  <p class="subhead">Pedestrian, cyclist, and scooter strikes &mdash; vulnerable road users (VRUs) &mdash; plus crashes on corridors of interest (currently Braddock Road, Mount Vernon Avenue, Russell Road, and Commonwealth Avenue) on Alexandria&rsquo;s public dispatch audio in December 2026. <strong>This log is very much in progress.</strong> Cards reflect what dispatch said in the moment; details and verdicts may be revised as more information surfaces. Companion to <a href="/archive/2026-11/">What Dispatch Heard in November</a>, <a href="/archive/2026-10/">October</a>, <a href="/archive/2026-09/">September</a>, <a href="/archive/2026-08/">August</a>, <a href="/archive/2026-07/">July</a>, <a href="/archive/2026-06/">June</a>, <a href="/archive/2026-05/">May</a>, and the original <a href="https://elenah77.github.io/what-dispatch-heard-in-april/">April retrospective</a>.</p>
+</header>
+
+<main>
+
+<article class="incident heavier" id="incident-01">
+  <div class="eyebrow">Tuesday, December&nbsp;1 &middot; 4:16&nbsp;PM &middot; <span class="neighborhood">Eisenhower Valley &middot; Eisenhower Ave</span></div>
+  <h3 class="location">4550 Eisenhower Ave near Clermont Ave</h3>
+  <div class="pills"><span class="pill type">Cyclist</span><span class="pill hit-and-run">Hit and run</span></div>
+  <blockquote class="excerpt">It&rsquo;s going to be for a male who was hit by a car. Car kept going. It&rsquo;s going to be a hit and run. Male patient does have a head injury.</blockquote>
+  <button type="button" class="play-all" aria-label="Play all clips in this card in sequence">&#9654; Play all clips in order</button>
+  <div class="clips">
+
+<div class="clip" data-clip-idx="0">
+  <div class="clip-meta">
+    <span class="clip-time">4:16:51&nbsp;PM &middot; <span class="tg AFD">AFD</span> &middot; 44s &middot; fire and EMS dispatched to a pedestrian struck at 4600 Eisenhower Ave, then to a bicyclist struck at 4551 Eisenhower Ave</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_01/6b0f3976499ba08b7bb6fe4c.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="1">
+  <div class="clip-meta">
+    <span class="clip-time">4:17:10&nbsp;PM &middot; <span class="tg APD">APD</span> &middot; 9s &middot; police told a man was hit by a car that kept going; he has a head injury</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_01/6b0f3962499ba08b7bb6efc8.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="2">
+  <div class="clip-meta">
+    <span class="clip-time">4:17:48&nbsp;PM &middot; <span class="tg APD">APD</span> &middot; 11s &middot; the vehicle, with tinted windows, last seen eastbound on Eisenhower toward Old Town</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_01/6b0f398b499ba08b7bb70d0a.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="3">
+  <div class="clip-meta">
+    <span class="clip-time">4:21:11&nbsp;PM &middot; <span class="tg AFD">AFD</span> &middot; 17s &middot; 2&nbsp;Bravo: Engine 210 corrects the location to in front of 4550 Eisenhower Ave: a bicyclist struck, down in the roadway, being evaluated for a head injury</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_01/6b0f3a5c499ba08b7bb7a68f.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="4">
+  <div class="clip-meta">
+    <span class="clip-time">4:24:50&nbsp;PM &middot; <span class="tg APD">APD</span> &middot; 16s &middot; no sign of the Mercedes between Old Town and the scene; the lookout goes to state police</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_01/6b0f3b36499ba08b7bb8472f.m4a"></audio>
+</div>
+
+  </div>
+  <p style="font-size:12px;color:var(--muted);margin:8px 0 0;font-style:italic">The SUV&rsquo;s Maryland tag, read on a separate transmission, is withheld.</p>
+  <p style="font-size:12px;color:var(--muted);margin:8px 0 0;font-style:italic">A driver hit a 40-year-old man on a bike in front of 4550 Eisenhower Avenue, near Clermont Avenue and the Restaurant Depot, late on a Tuesday afternoon, and kept going. The call went out as a pedestrian struck; Engine 210 found a bicyclist down in the roadway, moved him to the sidewalk, and evaluated him for a head injury. Police put out a lookout for a black Mercedes-Benz SUV with Maryland tags and tinted windows, last seen heading east on Eisenhower toward Old Town. An officer found no sign of it and asked that the lookout go to state police in case the driver was heading back to Maryland. No transport aired. Off the watched corridors; VRU strikes are tracked citywide.</p>
+  <div class="links">
+    <button type="button" class="share-card" data-anchor="incident-01" data-share-title="4550 Eisenhower Ave near Clermont Ave &mdash; What Dispatch Heard in December">Direct link</button>
+  </div>
+</article>
+
+<article class="incident heavier" id="incident-02">
+  <div class="eyebrow">Thursday, December&nbsp;3 &middot; 2:56&nbsp;PM &middot; <span class="neighborhood">Old Town &middot; King Street</span></div>
+  <h3 class="location">King St &amp; S Columbus St</h3>
+  <div class="pills"><span class="pill type">Pedestrian</span></div>
+  <blockquote class="excerpt">A 78-year-old female was struck by a white Mercedes, hit her head. The driver&rsquo;s still on scene.</blockquote>
+  <button type="button" class="play-all" aria-label="Play all clips in this card in sequence">&#9654; Play all clips in order</button>
+  <div class="clips">
+
+<div class="clip" data-clip-idx="0">
+  <div class="clip-meta">
+    <span class="clip-time">2:56:46&nbsp;PM &middot; <span class="tg AFD">AFD</span> &middot; 18s &middot; fire and EMS dispatched to a pedestrian struck at King St &amp; S Columbus St</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_02/6b11c9aa499ba08b7b1b1a06_trim.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="1">
+  <div class="clip-meta">
+    <span class="clip-time">2:57:00&nbsp;PM &middot; <span class="tg APD">APD</span> &middot; 26s &middot; police dispatched: an elderly woman struck by a white Mercedes; the vehicle still on scene; priority response</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_02/6b11c9b0499ba08b7b1b1ec9.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="2">
+  <div class="clip-meta">
+    <span class="clip-time">2:57:53&nbsp;PM &middot; <span class="tg AFD">AFD</span> &middot; 38s &middot; 2&nbsp;Bravo: a 78-year-old woman struck by a white Mercedes; she hit her head; the driver still on scene</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_02/6b11c9f0499ba08b7b1b50d3.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="3">
+  <div class="clip-meta">
+    <span class="clip-time">3:02:16&nbsp;PM &middot; <span class="tg APD">APD</span> &middot; 8s &middot; police units told to cut their response</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_02/6b11cad4499ba08b7b1c11d9.m4a"></audio>
+</div>
+
+  </div>
+  <p style="font-size:12px;color:var(--muted);margin:8px 0 0;font-style:italic">A driver in a white Mercedes hit a 78-year-old woman at King Street and South Columbus Street in Old Town on a Thursday afternoon. She hit her head; the driver stayed. Police cut their response about five minutes after dispatch, and no transport aired. The same corner where a <a href="/archive/2026-11/#incident-01">hit-and-run driver struck a cyclist on November&nbsp;1</a>. Dot offset ~40&nbsp;m west along King St to avoid stacking on the November dot. Off the watched corridors; VRU strikes are tracked citywide.</p>
+  <div class="links">
+    <button type="button" class="share-card" data-anchor="incident-02" data-share-title="King St &amp; S Columbus St &mdash; What Dispatch Heard in December">Direct link</button>
+  </div>
+</article>
+
+<article class="incident heavier" id="incident-03">
+  <div class="eyebrow">Friday, December&nbsp;4 &middot; 9:08&nbsp;AM &middot; <span class="neighborhood">Braddock Metro &middot; Braddock Rd corridor</span></div>
+  <h3 class="location">535 E Braddock Rd near Braddock Rd Metro</h3>
+  <div class="pills"><span class="pill type">Pedestrian</span><span class="pill" style="background:#fff6df;border:1px solid #EAA300;color:#8a6100;">Child</span><span class="pill hit-and-run">Hit and run</span></div>
+  <blockquote class="excerpt">The juvenile was seen limping and walking away in an unknown direction. He may have possibly been going to George Washington Middle School.</blockquote>
+  <button type="button" class="play-all" aria-label="Play all clips in this card in sequence">&#9654; Play all clips in order</button>
+  <div class="clips">
+
+<div class="clip" data-clip-idx="0">
+  <div class="clip-meta">
+    <span class="clip-time">9:08:35&nbsp;AM &middot; <span class="tg AFD">AFD</span> &middot; 25s &middot; fire and EMS dispatched to a pedestrian struck at 535 E Braddock Rd</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_03/6b12c980499ba08b7ba05565.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="1">
+  <div class="clip-meta">
+    <span class="clip-time">9:11:22&nbsp;AM &middot; <span class="tg APD">APD</span> &middot; 6s &middot; the striking vehicle: a black SUV, unknown tag, last seen northbound on Braddock</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_03/6b12ca16499ba08b7ba0af64.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="2">
+  <div class="clip-meta">
+    <span class="clip-time">9:11:26&nbsp;AM &middot; <span class="tg AFD">AFD</span> &middot; 26s &middot; 2&nbsp;Bravo: the caller says the vehicle and the pedestrian may be gone; the boy was seen limping away, possibly toward George Washington Middle School</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_03/6b12ca2e499ba08b7ba0be46.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="3">
+  <div class="clip-meta">
+    <span class="clip-time">9:51:14&nbsp;AM &middot; <span class="tg APD">APD</span> &middot; 11s &middot; an officer at the school asks for medics to 1005 Mount Vernon Ave for the child who was struck; he is in the nurse&rsquo;s office</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_03/6b12d374499ba08b7ba668d4.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="4">
+  <div class="clip-meta">
+    <span class="clip-time">9:57:58&nbsp;AM &middot; <span class="tg AFD">AFD</span> &middot; 28s &middot; 2&nbsp;Bravo: medics sent to the school: a 12-year-old boy, conscious and alert, with a hip injury; the nurse reports low pulse and blood pressure</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_03/6b12d519499ba08b7ba77c09.m4a"></audio>
+</div>
+
+  </div>
+  <p style="font-size:12px;color:var(--muted);margin:8px 0 0;font-style:italic">A driver hit a 12-year-old boy at 535 East Braddock Road, near the Braddock Road Metro, during the Friday morning school commute, and drove off in a black SUV, last seen heading north on Braddock. When Engine 205 arrived, no one was there: the caller said the boy had limped away, possibly toward George Washington Middle School. About 40 minutes later, an officer at the school called medics to the nurse&rsquo;s office at 1005 Mount Vernon Avenue for him. He was conscious and alert with a hip injury, and the nurse reported that his pulse and blood pressure were low. Transport did not air. The same block as the <a href="/archive/2026-11/#incident-03">November&nbsp;3 strike at the Metro</a> and the <a href="https://elenah77.github.io/what-dispatch-heard-in-april/#incident-64">April&nbsp;22 crosswalk hit-and-run</a>. Dot offset ~25&nbsp;m east along Braddock Rd to avoid stacking on the November dot.</p>
+  <div class="links">
+    <button type="button" class="share-card" data-anchor="incident-03" data-share-title="535 E Braddock Rd near Braddock Rd Metro &mdash; What Dispatch Heard in December">Direct link</button>
+  </div>
+</article>
+
+<article class="incident heavier" id="incident-05">
+  <div class="eyebrow">Friday, December&nbsp;4 &middot; 7:41&nbsp;PM &middot; <span class="neighborhood">Duke Street &middot; Quaker Lane</span></div>
+  <h3 class="location">Duke St &amp; N Quaker Ln</h3>
+  <div class="pills"><span class="pill type">Pedestrian</span></div>
+  <blockquote class="excerpt">It was stated the patient was struck by a vehicle and told the striking vehicle to leave.</blockquote>
+  <button type="button" class="play-all" aria-label="Play all clips in this card in sequence">&#9654; Play all clips in order</button>
+  <div class="clips">
+
+<div class="clip" data-clip-idx="0">
+  <div class="clip-meta">
+    <span class="clip-time">7:41:28&nbsp;PM &middot; <span class="tg APD">APD</span> &middot; 14s &middot; police and medics sent to Duke St &amp; N Quaker Ln for a man down in the crosswalk</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_05/6b135dcd499ba08b7b082c7f.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="1">
+  <div class="clip-meta">
+    <span class="clip-time">7:44:58&nbsp;PM &middot; <span class="tg APD">APD</span> &middot; 9s &middot; the man says he was struck by a vehicle and told the driver to leave</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_05/6b135e95499ba08b7b08a617.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="2">
+  <div class="clip-meta">
+    <span class="clip-time">7:46:20&nbsp;PM &middot; <span class="tg AFD">AFD</span> &middot; 6s &middot; 2&nbsp;Bravo: Engine 207: the call notes name a red Toyota Tundra</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_05/6b135ee6499ba08b7b08d8ca.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="3">
+  <div class="clip-meta">
+    <span class="clip-time">7:51:10&nbsp;PM &middot; <span class="tg AFD">AFD</span> &middot; 12s &middot; 2&nbsp;Bravo: Engine 207: no patient care needed; APD on scene</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_05/6b13600e499ba08b7b099982.m4a"></audio>
+</div>
+
+  </div>
+  <p style="font-size:12px;color:var(--muted);margin:8px 0 0;font-style:italic">A caller found a man down in the crosswalk at Duke Street and North Quaker Lane on a Friday evening. He said a driver had hit him and that he had told the driver to leave; the call notes name a red Toyota Tundra. He walked off along Duke Street, where an officer caught up with him, and Engine 207 reported that no patient care was needed. Because he sent the driver away himself, this card does not count it as a hit-and-run. A strike like this is unlikely to reach any crash report. Off the watched corridors; VRU strikes are tracked citywide.</p>
+  <div class="links">
+    <button type="button" class="share-card" data-anchor="incident-05" data-share-title="Duke St &amp; N Quaker Ln &mdash; What Dispatch Heard in December">Direct link</button>
+  </div>
+</article>
+
+<article class="incident heavier" id="incident-06">
+  <div class="eyebrow">Sunday, December&nbsp;6 &middot; 6:08&nbsp;PM &middot; <span class="neighborhood">West End &middot; Beauregard St</span></div>
+  <h3 class="location">N Beauregard St &amp; Reading Ave</h3>
+  <div class="pills"><span class="pill type">Pedestrian</span></div>
+  <blockquote class="excerpt">We&rsquo;ll be checking for a blue Trailblazer that struck a 50-year-old male. [He] references pain and trouble breathing.</blockquote>
+  <button type="button" class="play-all" aria-label="Play all clips in this card in sequence">&#9654; Play all clips in order</button>
+  <div class="clips">
+
+<div class="clip" data-clip-idx="0">
+  <div class="clip-meta">
+    <span class="clip-time">6:08:11&nbsp;PM &middot; <span class="tg AFD">AFD</span> &middot; 18s &middot; fire and EMS dispatched to a pedestrian struck at N Beauregard St &amp; Reading Ave</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_06/6b15eaf2499ba08b7b3566c8.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="1">
+  <div class="clip-meta">
+    <span class="clip-time">6:08:51&nbsp;PM &middot; <span class="tg APD">APD</span> &middot; 18s &middot; police dispatched: a blue Trailblazer struck a 50-year-old man, who reports pain and trouble breathing</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_06/6b15eb1c499ba08b7b357bad.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="2">
+  <div class="clip-meta">
+    <span class="clip-time">6:09:12&nbsp;PM &middot; <span class="tg AFD">AFD</span> &middot; 21s &middot; 2&nbsp;Bravo: the Trailblazer is still on scene; the man is alert and breathing, with pain all over</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_06/6b15eb31499ba08b7b3586c2.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="3">
+  <div class="clip-meta">
+    <span class="clip-time">6:12:18&nbsp;PM &middot; <span class="tg APD">APD</span> &middot; 8s &middot; police units slow their response</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_06/6b15ebdf499ba08b7b35e4ef.m4a"></audio>
+</div>
+
+  </div>
+  <p style="font-size:12px;color:var(--muted);margin:8px 0 0;font-style:italic">A driver in a blue Chevrolet Trailblazer hit a 50-year-old man at North Beauregard Street and Reading Avenue on a Sunday evening, after dark. He was alert, with pain all over and trouble breathing; the driver stayed. Police slowed their response four minutes in, and no transport aired. The same corner as an <a href="https://elenah77.github.io/what-dispatch-heard-in-april/#incident-54">April pedestrian strike</a>. Dot offset ~40&nbsp;m north along Beauregard St to avoid stacking on the April dot. Off the watched corridors; VRU strikes are tracked citywide.</p>
+  <div class="links">
+    <button type="button" class="share-card" data-anchor="incident-06" data-share-title="N Beauregard St &amp; Reading Ave &mdash; What Dispatch Heard in December">Direct link</button>
+  </div>
+</article>
+
+<article class="incident heavier" id="incident-08">
+  <div class="eyebrow">Monday, December&nbsp;7 &middot; 4:58&nbsp;AM &middot; <span class="neighborhood">West End &middot; Bragg St</span></div>
+  <h3 class="location">Hotel parking lot, 110 S Bragg St</h3>
+  <div class="pills"><span class="pill type">Pedestrian</span><span class="pill hit-and-run">Hit and run</span></div>
+  <blockquote class="excerpt">Male caller states he was in the hotel parking lot and was struck by an unknown black vehicle.</blockquote>
+  <button type="button" class="play-all" aria-label="Play all clips in this card in sequence">&#9654; Play all clips in order</button>
+  <div class="clips">
+
+<div class="clip" data-clip-idx="0">
+  <div class="clip-meta">
+    <span class="clip-time">4:58:31&nbsp;AM &middot; <span class="tg AFD">AFD</span> &middot; 20s &middot; fire and EMS dispatched to a pedestrian struck at 110 S Bragg St</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_08/6b16835f499ba08b7b7409ab.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="1">
+  <div class="clip-meta">
+    <span class="clip-time">4:58:42&nbsp;AM &middot; <span class="tg APD">APD</span> &middot; 17s &middot; police dispatched: a man says he was struck by an unknown black vehicle in the hotel parking lot</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_08/6b16836b499ba08b7b740c4c.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="2">
+  <div class="clip-meta">
+    <span class="clip-time">5:01:05&nbsp;AM &middot; <span class="tg AFD">AFD</span> &middot; 16s &middot; 2&nbsp;Bravo: the vehicle took off; he reports hip pain and a missing tooth</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_08/6b1683f5499ba08b7b743a2d.m4a"></audio>
+</div>
+
+  </div>
+  <p style="font-size:12px;color:var(--muted);margin:8px 0 0;font-style:italic">A man told dispatchers that the driver of a black vehicle hit him in the parking lot of the Super&nbsp;8 at 110 South Bragg Street before dawn on a Monday and took off; the direction of travel was unknown. He reported hip pain and a missing tooth. No transport aired. A parking-lot strike, off the public street, like the <a href="/archive/2026-08/#incident-17">August hit-and-run in the Target lot</a>. Off the watched corridors; VRU strikes are tracked citywide.</p>
+  <div class="links">
+    <button type="button" class="share-card" data-anchor="incident-08" data-share-title="Hotel parking lot, 110 S Bragg St &mdash; What Dispatch Heard in December">Direct link</button>
+  </div>
+</article>
+
+<article class="incident heavier" id="incident-10">
+  <div class="eyebrow">Monday, December&nbsp;7 &middot; 3:25&nbsp;PM &middot; <span class="neighborhood">Del Ray</span></div>
+  <h3 class="location">E Monroe Ave &amp; Leslie Ave</h3>
+  <div class="pills"><span class="pill type">Pedestrian</span></div>
+  <blockquote class="excerpt">Crash with pedestrian struck with injury at East Monroe Avenue and Leslie Avenue. We&rsquo;re looking for a pedestrian struck. We have the driver on the phone.</blockquote>
+  <button type="button" class="play-all" aria-label="Play all clips in this card in sequence">&#9654; Play all clips in order</button>
+  <div class="clips">
+
+<div class="clip" data-clip-idx="0">
+  <div class="clip-meta">
+    <span class="clip-time">3:25:05&nbsp;PM &middot; <span class="tg AFD">AFD</span> &middot; 28s &middot; fire and EMS dispatched to a pedestrian struck at E Monroe Ave &amp; Leslie Ave, then sent back into service</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_10/6b171644499ba08b7bccb4a5.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="1">
+  <div class="clip-meta">
+    <span class="clip-time">3:25:48&nbsp;PM &middot; <span class="tg APD">APD</span> &middot; 23s &middot; police dispatched to a crash with a pedestrian struck with injury; the driver is on the phone</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_10/6b17166a499ba08b7bccd055.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="2">
+  <div class="clip-meta">
+    <span class="clip-time">3:27:20&nbsp;PM &middot; <span class="tg APD">APD</span> &middot; 10s &middot; the driver took the pedestrian to the hospital; units slow their response</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_10/6b1716b5499ba08b7bcd046c.m4a"></audio>
+</div>
+
+  </div>
+  <p style="font-size:12px;color:var(--muted);margin:8px 0 0;font-style:italic">A driver hit a pedestrian at East Monroe Avenue and Leslie Avenue in Del Ray on a Monday afternoon, then drove the injured person to the hospital. Fire&rsquo;s dispatch was cancelled within seconds as &ldquo;entered by accident&rdquo;; two minutes later police reported that the driver had already taken the pedestrian to the hospital. The nature of the injury did not air. Two blocks west of Mount Vernon Avenue.</p>
+  <div class="links">
+    <button type="button" class="share-card" data-anchor="incident-10" data-share-title="E Monroe Ave &amp; Leslie Ave &mdash; What Dispatch Heard in December">Direct link</button>
+  </div>
+</article>
+
+<div class="section-divider" id="corridor">
+  <h2>Corridor incidents</h2>
+  <p class="intro">Vehicle crashes and other corridor incidents (no confirmed pedestrian, cyclist, or scooter strike) on corridors of interest: <b>Braddock Road (Phase 1 east, Phase 2 / Minnie Howard campus area west)</b>, <b>Mount Vernon Avenue</b>, <b>Russell Road</b>, which traces the DRCA boundary, and <b>Commonwealth Avenue</b>. Tracked for the record, not as VRU strikes.</p>
+</div>
+
+<article class="incident" id="incident-04">
+  <div class="eyebrow">Friday, December&nbsp;4 &middot; 5:23&nbsp;PM &middot; <span class="neighborhood">Braddock Rd corridor</span></div>
+  <h3 class="location">908 W Braddock Rd</h3>
+  <div class="pills"><span class="pill vehicle-crash">Vehicle crash</span></div>
+  <blockquote class="excerpt">MVC property damage in 908 West Braddock, 908 West Braddock. Silver Lexus hit a parked car, it was a Toyota Prius.</blockquote>
+  <button type="button" class="play-all" aria-label="Play all clips in this card in sequence">&#9654; Play all clips in order</button>
+  <div class="clips">
+
+<div class="clip" data-clip-idx="0">
+  <div class="clip-meta">
+    <span class="clip-time">5:23:04&nbsp;PM &middot; <span class="tg APD">APD</span> &middot; 10s &middot; an officer sent to a property-damage crash: a silver Lexus hit a parked Toyota Prius</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_04/6b133d55499ba08b7bf17d19.m4a"></audio>
+</div>
+
+  </div>
+  <p style="font-size:12px;color:var(--muted);margin:8px 0 0;font-style:italic">A driver in a silver Lexus hit a parked Toyota Prius at 908 West Braddock Road, west of Russell Road, early on a Friday evening. Property damage only: no injuries aired, and no fire or EMS was dispatched.</p>
+  <div class="links">
+    <button type="button" class="share-card" data-anchor="incident-04" data-share-title="908 W Braddock Rd &mdash; What Dispatch Heard in December">Direct link</button>
+  </div>
+</article>
+
+<article class="incident" id="incident-07">
+  <div class="eyebrow">Sunday, December&nbsp;6 &middot; 9:04&nbsp;PM &middot; <span class="neighborhood">Arlandria &middot; MVA corridor</span></div>
+  <h3 class="location">4124 Mount Vernon Ave</h3>
+  <div class="pills"><span class="pill vehicle-crash">Vehicle crash</span><span class="pill hit-and-run">Hit and run</span></div>
+  <blockquote class="excerpt">Hit and run, 4124 Mount Vernon Avenue. Striking vehicle&rsquo;s a black Wrangler that was last seen southbound on Mount Vernon. Bearing a Virginia tag [&hellip; &mdash; redacted.]</blockquote>
+  <button type="button" class="play-all" aria-label="Play all clips in this card in sequence">&#9654; Play all clips in order</button>
+  <div class="clips">
+
+<div class="clip" data-clip-idx="0">
+  <div class="clip-meta">
+    <span class="clip-time">9:04:49&nbsp;PM &middot; <span class="tg APD">APD</span> &middot; 15s &middot; police dispatched to a hit-and-run at 4124 Mount Vernon Ave: a black Jeep Wrangler, last seen southbound</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_07/6b161455499ba08b7b4b2d44_redacted.m4a"></audio>
+</div>
+
+  </div>
+  <p style="font-size:12px;color:var(--muted);margin:8px 0 0;font-style:italic">The tag read at the end of this clip has been muted.</p>
+  <p style="font-size:12px;color:var(--muted);margin:8px 0 0;font-style:italic">A driver in a black Jeep Wrangler hit something at 4124 Mount Vernon Avenue in Arlandria on a Sunday night and left, heading south on Mount Vernon. Dispatch aired one line, with a street address rather than an intersection; it did not say what was hit or whether it happened in the street or a parking lot. No injuries aired, and no fire or EMS was dispatched. Dot offset ~20&nbsp;m north along Mount Vernon Ave to avoid stacking on a July dot.</p>
+  <div class="links">
+    <button type="button" class="share-card" data-anchor="incident-07" data-share-title="4124 Mount Vernon Ave &mdash; What Dispatch Heard in December">Direct link</button>
+  </div>
+</article>
+
+<article class="incident" id="incident-09">
+  <div class="eyebrow">Monday, December&nbsp;7 &middot; 2:36&nbsp;PM &middot; <span class="neighborhood">Del Ray &middot; MVA corridor</span></div>
+  <h3 class="location">Mount Vernon Ave &amp; Glebe Rd</h3>
+  <div class="pills"><span class="pill vehicle-crash">Vehicle crash</span></div>
+  <blockquote class="excerpt">The location of the crash at the intersection of Mount Vernon and Glebe. And they&rsquo;re going to have one of the lanes shut down for right now.</blockquote>
+  <button type="button" class="play-all" aria-label="Play all clips in this card in sequence">&#9654; Play all clips in order</button>
+  <div class="clips">
+
+<div class="clip" data-clip-idx="0">
+  <div class="clip-meta">
+    <span class="clip-time">2:36:43&nbsp;PM &middot; <span class="tg APD">APD</span> &middot; 11s &middot; a crash at Mount Vernon Ave &amp; Glebe Rd; one lane shut down</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_09/6b170adb499ba08b7bc42f6d.m4a"></audio>
+</div>
+
+<div class="clip" data-clip-idx="1">
+  <div class="clip-meta">
+    <span class="clip-time">2:36:58&nbsp;PM &middot; <span class="tg APD">APD</span> &middot; 8s &middot; the closed lane is one of the westbound lanes on Glebe</span>
+  </div>
+  <audio controls preload="none" src="audio/incident_09/6b170ae7499ba08b7bc43b37.m4a"></audio>
+</div>
+
+  </div>
+  <p style="font-size:12px;color:var(--muted);margin:8px 0 0;font-style:italic">A crash at Mount Vernon Avenue and Glebe Road on a Monday afternoon closed one westbound lane of Glebe. No injuries aired, and no fire or EMS was dispatched. Earlier on this log at this corner: hit-and-runs in <a href="/archive/2026-08/#incident-02">August</a> and <a href="/archive/2026-10/#incident-38">October</a>, a <a href="/archive/2026-10/#incident-13">pedestrian struck in October</a>, and a <a href="/archive/2026-11/#incident-06">property-damage crash in November</a>. Dot offset ~40&nbsp;m west along Glebe Rd to avoid stacking.</p>
+  <div class="links">
+    <button type="button" class="share-card" data-anchor="incident-09" data-share-title="Mount Vernon Ave &amp; Glebe Rd &mdash; What Dispatch Heard in December">Direct link</button>
+  </div>
+</article>
+
+</main>
+
+<footer>
+  <div style="max-width: 680px; margin: 0 auto; padding: 0 24px;">
+    <div class="byline">By Elena Hutchison &middot; written in personal capacity</div>
+    <p>A running log of pedestrian, cyclist, and scooter strikes audible on Alexandria&rsquo;s public dispatch (OpenMHz, system <em>alex</em>, talkgroups APD&nbsp;1 and AFD&nbsp;2&nbsp;Alpha) in December 2026. Methodology and source code: <a href="https://github.com/ElenaH77/dispatch-pedestrian-monitor">dispatch-pedestrian-monitor</a>.</p>
+    <p>Companion to <a href="/archive/2026-11/">What Dispatch Heard in November</a>, <a href="/archive/2026-10/">October</a>, <a href="/archive/2026-09/">September</a>, <a href="/archive/2026-08/">August</a>, <a href="/archive/2026-07/">July</a>, <a href="/archive/2026-06/">June</a>, <a href="/archive/2026-05/">May</a>, and the original <a href="https://elenah77.github.io/what-dispatch-heard-in-april/">April retrospective</a>.</p>
+    <div class="last-updated">Last updated &middot; December 8, 2026 &middot; 2:00 PM ET</div>
+  </div>
+</footer>
+
+<script>
+function pauseOthersExcept(a) {
+  document.querySelectorAll('audio').forEach(o => {
+    if (o !== a && !o.paused) o.pause();
+  });
+}
+document.querySelectorAll('audio').forEach(a => {
+  a.addEventListener('play', () => pauseOthersExcept(a));
+});
+
+document.querySelectorAll('button.play-all').forEach(btn => {
+  const card = btn.closest('article.incident');
+  const audios = Array.from(card.querySelectorAll('.clip audio'));
+  let idx = 0;
+  let running = false;
+  let expectedAudio = null;
+
+  function stop() {
+    running = false;
+    expectedAudio = null;
+    btn.textContent = '▶ Play all clips in order';
+    audios.forEach(a => { try { a.pause(); } catch (_) {} });
+  }
+
+  function playNext() {
+    if (!running || idx >= audios.length) { stop(); return; }
+    const a = audios[idx];
+    expectedAudio = a;
+    pauseOthersExcept(a);
+    try { a.currentTime = 0; } catch (_) {}
+    const advance = () => {
+      a.removeEventListener('ended', advance);
+      if (running) { idx++; playNext(); }
+    };
+    a.addEventListener('ended', advance);
+    const p = a.play();
+    if (p && p.catch) p.catch(err => {
+      console.warn('Play All: play() rejected', err);
+      stop();
+    });
+  }
+
+  btn.addEventListener('click', () => {
+    if (running) { stop(); return; }
+    idx = 0;
+    running = true;
+    btn.textContent = '■ Stop';
+    audios.forEach(a => { try { a.load(); } catch (_) {} });
+    playNext();
+  });
+
+  audios.forEach(a => a.addEventListener('play', () => {
+    if (running && a !== expectedAudio) stop();
+  }));
+});
+
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('article.incident').forEach(el => io.observe(el));
+
+document.querySelectorAll('button.share-card').forEach(btn => {
+  btn.addEventListener('click', async () => {
+    const anchor = btn.dataset.anchor;
+    const title = btn.dataset.shareTitle || document.title;
+    const base = window.location.origin + window.location.pathname;
+    const url = base + '#' + anchor;
+
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: title, url: url });
+        return;
+      } catch (e) {
+        // user dismissed — fall through to clipboard
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(url);
+      const orig = btn.textContent;
+      btn.textContent = 'Link copied';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = orig;
+        btn.classList.remove('copied');
+      }, 1800);
+    } catch (e) {
+      window.prompt('Copy this link', url);
+    }
+  });
+});
+</script>
+<script data-goatcounter="https://aprildispatch.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

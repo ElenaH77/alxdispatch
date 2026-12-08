@@ -89,6 +89,7 @@
     <button type="button" class="chip mon on" data-m="September" aria-pressed="true">Sep</button>
     <button type="button" class="chip mon on" data-m="October" aria-pressed="true">Oct</button>
     <button type="button" class="chip mon on" data-m="November" aria-pressed="true">Nov</button>
+    <button type="button" class="chip mon on" data-m="December" aria-pressed="true">Dec</button>
     <button type="button" class="chip on" id="cAllMon" aria-pressed="true">All</button>
     <button type="button" class="chip" id="cNoMon" aria-pressed="false">None</button>
   </div>
@@ -121,10 +122,10 @@
 </div>
 
 <div class="latest">
-  <a href="/archive/2026-11/">
+  <a href="/archive/2026-12/">
     <span>
       <span class="lbl">Latest monthly write-up</span><br/>
-      <span class="ttl">Read the November 2026 summary &rarr;</span>
+      <span class="ttl">Read the December 2026 summary &rarr;</span>
     </span>
     <span class="arw">&rarr;</span>
   </a>
@@ -231,7 +232,7 @@ function initMap(){
 }
 
 const F = { vru:true, veh:false, child:false, drca:false,
-  months:new Set(['April','May','June','July','August','September','October','November']) };
+  months:new Set(['April','May','June','July','August','September','October','November','December']) };
   // New months: add the month name here AND a .chip.mon button in #controls.
 
 function syncAllMon(){
